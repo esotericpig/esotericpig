@@ -6,8 +6,8 @@
       <td>:scroll: lib</td>
       <td>:bento: app</td>
       <td>:video_game: game</td>
+      <td>:snowflake: site</td>
       <td>:trident: fork</td>
-      <td>&nbsp;</td>
     </tr>
     <tr><td colspan="5">&nbsp;</td></tr>
   </tbody>
@@ -28,12 +28,18 @@
 
 <table>
   <tbody>
-    <tr><th colspan="4" align="left">:tanabata_tree: Sites</th></tr>
+    <tr><th colspan="4" align="left">:tanabata_tree: Misc.</th></tr>
     <tr>
-      <td>:bento:</td>
+      <td>:snowflake:</td>
       <td>:japanese_castle:</td>
       <td><a href="https://esotericpig.github.io/index.html">Docs</a></td>
       <td>My Docs for some projects.</td>
+    </tr>
+    <tr>
+      <td>:bento:</td>
+      <td>:japanese_castle:</td>
+      <td><a href="https://gist.github.com/esotericpig">Gists</a></td>
+      <td>My GitHub Gists.</td>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
   </tbody>
